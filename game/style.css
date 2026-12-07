@@ -1,0 +1,137 @@
+/* Kickoff Kings — page chrome: dark stadium frame around the canvas. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% -10%, #1c4a28 0%, #0c1f12 55%, #07130a 100%);
+  color: #eaf5ec;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.shell {
+  width: min(1000px, 100%);
+}
+
+.scoreboard {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  background: #101c13;
+  border: 1px solid #2a4a32;
+  border-radius: 12px 12px 0 0;
+  padding: 10px 14px;
+}
+
+.team {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+}
+
+.team.away { justify-content: flex-end; }
+
+.team .dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e8442e;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25);
+}
+
+.team.away .dot { background: #2b6fe3; }
+
+.team .score {
+  font-size: 30px;
+  font-weight: 900;
+  min-width: 34px;
+  text-align: center;
+  background: #050a06;
+  border-radius: 8px;
+  padding: 2px 6px;
+}
+
+.clock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+}
+
+.clock #match-clock {
+  font-size: 26px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.clock .half {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ffd94d;
+}
+
+.power {
+  position: relative;
+  height: 8px;
+  background: #101c13;
+  border-left: 1px solid #2a4a32;
+  border-right: 1px solid #2a4a32;
+}
+
+.power #shot-power {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #7cfc9a, #ffd94d 60%, #ff7847);
+  transition: width 60ms linear;
+}
+
+.power span {
+  position: absolute;
+  right: 8px;
+  top: -15px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #9dc4a4;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2a4a32;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  background: #358a45;
+  cursor: crosshair;
+}
+
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #9dc4a4;
+}
+
+.help #match-hint {
+  color: #ffd94d;
+  font-weight: 700;
+}
+
+.help .spacer { flex: 1; }
+
+.help #mute-state { color: #cfe8d2; }

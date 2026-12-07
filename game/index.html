@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kickoff Kings — 5-a-side Street Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="scoreboard" aria-label="Scoreboard">
+    <div class="team home"><span class="dot"></span><span class="name">Ember FC</span><span class="score" id="score-home">0</span></div>
+    <div class="clock"><span id="match-clock">02:00</span><span class="half" id="match-half">1ST HALF</span></div>
+    <div class="team away"><span class="score" id="score-away">0</span><span class="name">Azure FC</span><span class="dot"></span></div>
+  </header>
+  <div class="power"><div id="shot-power"></div><span>SHOT POWER</span></div>
+  <canvas id="game" width="960" height="600"></canvas>
+  <footer class="help">
+    <span id="match-hint">Click or press Enter to kick off</span>
+    <span class="spacer"></span>
+    <span>WASD move · SPACE shoot · Click / X pass · SHIFT sprint · P pause</span>
+    <span id="mute-state">Sound on (M)</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
